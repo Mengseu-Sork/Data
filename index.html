@@ -1,0 +1,431 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HealthBridge - Bridging the Gap to Better Health</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <style>
+        .gradient-bg {
+            background: linear-gradient(135deg, #10b981 0%, #059669 100%);
+        }
+        .feature-card {
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        .feature-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1);
+        }
+    </style>
+</head>
+<body class="bg-gray-50">
+    <!-- Header -->
+    <header class="gradient-bg text-white">
+        <nav class="container mx-auto px-6 py-4">
+            <div class="flex items-center justify-between">
+                <div class="flex items-center space-x-3">
+                    <div class="w-10 h-10 bg-white rounded-full flex items-center justify-center">
+                        <span class="text-emerald-600 font-bold text-lg">H</span>
+                    </div>
+                    <span class="text-xl font-bold">HealthBridge</span>
+                </div>
+                <div class="hidden md:flex space-x-6">
+                    <a href="#features" class="hover:text-emerald-200 transition-colors">Features</a>
+                    <a href="#statistics" class="hover:text-emerald-200 transition-colors">Statistics</a>
+                    <a href="#about" class="hover:text-emerald-200 transition-colors">About</a>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="gradient-bg text-white py-20">
+        <div class="container mx-auto px-6">
+            <div class="flex flex-col lg:flex-row items-center">
+                <div class="lg:w-1/2 mb-10 lg:mb-0">
+                    <h1 class="text-4xl lg:text-6xl font-bold mb-6">
+                        Introducing<br>
+                        <span class="text-emerald-200">HealthBridge</span>
+                    </h1>
+                    <p class="text-xl mb-8 text-emerald-100">
+                        Bridging the Gap to Better Health
+                    </p>
+                    <p class="text-lg mb-8 leading-relaxed">
+                        Comprehensive healthcare solutions designed for Southeast Asian communities, 
+                        providing telehealth services, health education, and maternity care support.
+                    </p>
+                    <button class="bg-white text-emerald-600 px-8 py-3 rounded-lg font-semibold hover:bg-emerald-50 transition-colors">
+                        Download App
+                    </button>
+                </div>
+                <div class="lg:w-1/2 flex justify-center">
+                    <img src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/9.jpg-BqmFqMOqyRxXE0xM47UYCO2HfyvC8b.jpeg" alt="HealthBridge App Introduction" 
+                         class="max-w-full h-auto rounded-lg shadow-2xl">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="features" class="py-20 bg-white">
+        <div class="container mx-auto px-6">
+            <h2 class="text-3xl lg:text-4xl font-bold text-center mb-16 text-gray-800">
+                Comprehensive Health Features
+            </h2>
+            
+            <!-- Feature 1: Telehealth -->
+            <div class="feature-card bg-white rounded-xl shadow-lg p-8 mb-12">
+                <div class="flex flex-col lg:flex-row items-center">
+                    <div class="lg:w-1/2 mb-8 lg:mb-0 lg:pr-8">
+                        <h3 class="text-2xl font-bold mb-4 text-gray-800">Feature 1: Telehealth Consultations</h3>
+                        <div class="space-y-3">
+                            <div class="flex items-center">
+                                <div class="w-2 h-2 bg-emerald-500 rounded-full mr-3"></div>
+                                <span class="text-gray-700">On-Demand Consultations</span>
+                            </div>
+                            <div class="flex items-center">
+                                <div class="w-2 h-2 bg-emerald-500 rounded-full mr-3"></div>
+                                <span class="text-gray-700">Book an Appointment</span>
+                            </div>
+                            <div class="flex items-center">
+                                <div class="w-2 h-2 bg-emerald-500 rounded-full mr-3"></div>
+                                <span class="text-gray-700">Medicine Delivery</span>
+                            </div>
+                            <div class="flex items-center">
+                                <div class="w-2 h-2 bg-emerald-500 rounded-full mr-3"></div>
+                                <span class="text-gray-700">Medical Records</span>
+                            </div>
+                            <div class="flex items-center">
+                                <div class="w-2 h-2 bg-emerald-500 rounded-full mr-3"></div>
+                                <span class="text-gray-700">AI Chatbot Assistant</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="lg:w-1/2">
+                        <img src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/10.jpg-cy0oSdcFk1eUQLt44zdFpGssaPUUkF.jpeg" alt="Telehealth Consultations Feature" 
+                             class="w-full h-auto rounded-lg shadow-md">
+                    </div>
+                </div>
+            </div>
+
+            <!-- Feature 2: Health Education -->
+            <div class="feature-card bg-white rounded-xl shadow-lg p-8 mb-12">
+                <div class="flex flex-col lg:flex-row-reverse items-center">
+                    <div class="lg:w-1/2 mb-8 lg:mb-0 lg:pl-8">
+                        <h3 class="text-2xl font-bold mb-4 text-gray-800">Feature 2: Health Education Hub</h3>
+                        <div class="space-y-3">
+                            <div class="flex items-center">
+                                <div class="w-2 h-2 bg-teal-500 rounded-full mr-3"></div>
+                                <span class="text-gray-700">Tailored Health News</span>
+                            </div>
+                            <div class="flex items-center">
+                                <div class="w-2 h-2 bg-teal-500 rounded-full mr-3"></div>
+                                <span class="text-gray-700">Nutrition Information</span>
+                            </div>
+                            <div class="flex items-center">
+                                <div class="w-2 h-2 bg-teal-500 rounded-full mr-3"></div>
+                                <span class="text-gray-700">Exercise Tips</span>
+                            </div>
+                            <div class="flex items-center">
+                                <div class="w-2 h-2 bg-teal-500 rounded-full mr-3"></div>
+                                <span class="text-gray-700">Health Forum</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="lg:w-1/2">
+                        <img src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/11.jpg-zd4CbrSpPE6k94lj7OZw9LO1aV0BIx.jpeg" alt="Health Education Hub Feature" 
+                             class="w-full h-auto rounded-lg shadow-md">
+                    </div>
+                </div>
+            </div>
+
+            <!-- Feature 3: Maternity Care -->
+            <div class="feature-card bg-white rounded-xl shadow-lg p-8 mb-12">
+                <div class="flex flex-col lg:flex-row items-center">
+                    <div class="lg:w-1/2 mb-8 lg:mb-0 lg:pr-8">
+                        <h3 class="text-2xl font-bold mb-4 text-gray-800">Feature 3: Maternity Care</h3>
+                        <div class="space-y-3">
+                            <div class="flex items-center">
+                                <div class="w-2 h-2 bg-pink-500 rounded-full mr-3"></div>
+                                <span class="text-gray-700">Maternity and Newborn Tracker</span>
+                            </div>
+                            <div class="flex items-center">
+                                <div class="w-2 h-2 bg-pink-500 rounded-full mr-3"></div>
+                                <span class="text-gray-700">Food and Nutrition</span>
+                            </div>
+                            <div class="flex items-center">
+                                <div class="w-2 h-2 bg-pink-500 rounded-full mr-3"></div>
+                                <span class="text-gray-700">Newborn Care</span>
+                            </div>
+                            <div class="flex items-center">
+                                <div class="w-2 h-2 bg-pink-500 rounded-full mr-3"></div>
+                                <span class="text-gray-700">Avoid Harmful Practices</span>
+                            </div>
+                            <div class="flex items-center">
+                                <div class="w-2 h-2 bg-pink-500 rounded-full mr-3"></div>
+                                <span class="text-gray-700">Emergency Contact</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="lg:w-1/2">
+                        <img src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/13.jpg-ElzQdbpyNSwMEIi2chBJxwualaa1x8.jpeg" alt="Maternity Care Feature" 
+                             class="w-full h-auto rounded-lg shadow-md">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Health Education Details -->
+    <section class="py-20 bg-gray-100">
+        <div class="container mx-auto px-6">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+                <div>
+                    <img src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/12.jpg-ix86yafD7KloDhu2MYSSVDzAeRWwbC.jpeg" alt="Tailored Health News" 
+                         class="w-full h-auto rounded-lg shadow-lg">
+                </div>
+                <div class="bg-emerald-50 p-8 rounded-lg">
+                    <h3 class="text-2xl font-bold mb-4 text-emerald-800">Tailored Health News</h3>
+                    <p class="text-emerald-700 text-lg leading-relaxed">
+                        If malaria is prevalent in the user's area, they will receive 
+                        <strong>articles on malaria prevention</strong>, including tips like eliminating 
+                        mosquito breeding sites and using insecticide-treated nets.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Harmful Practices Section -->
+    <section class="py-20 bg-white">
+        <div class="container mx-auto px-6">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+                <div class="bg-pink-50 p-8 rounded-lg">
+                    <h3 class="text-2xl font-bold mb-4 text-pink-800 flex items-center">
+                        Avoid Harmful Practices 
+                        <span class="ml-3 text-red-500 text-3xl">🚫</span>
+                    </h3>
+                    <p class="text-pink-700 text-lg leading-relaxed mb-4">
+                        Educate users about <strong>harmful traditional or outdated practices</strong>, such as:
+                    </p>
+                    <ul class="space-y-2 text-pink-700">
+                        <li>• Hot bed confinement</li>
+                        <li>• Applying unsafe substances to the umbilical cord</li>
+                        <li>• Delaying breastfeeding</li>
+                    </ul>
+                </div>
+                <div>
+                    <img src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/14.jpg-4toFrRV1a8GR0xTJOoaxMOWydOgFGu.jpeg" alt="Avoid Harmful Practices" 
+                         class="w-full h-auto rounded-lg shadow-lg">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Statistics Section with Charts -->
+    <section id="statistics" class="py-20 bg-gray-900 text-white">
+        <div class="container mx-auto px-6">
+            <h2 class="text-3xl lg:text-4xl font-bold text-center mb-16">
+                Health Impact Statistics
+            </h2>
+            
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12">
+                <!-- Telehealth Usage Chart -->
+                <div class="bg-gray-800 p-6 rounded-lg">
+                    <h3 class="text-xl font-bold mb-4 text-center">Telehealth Consultations Growth</h3>
+                    <canvas id="telehealthChart" width="400" height="300"></canvas>
+                </div>
+                
+                <!-- Health Education Engagement Chart -->
+                <div class="bg-gray-800 p-6 rounded-lg">
+                    <h3 class="text-xl font-bold mb-4 text-center">Health Education Engagement</h3>
+                    <canvas id="educationChart" width="400" height="300"></canvas>
+                </div>
+                
+                <!-- Maternity Care Statistics -->
+                <div class="bg-gray-800 p-6 rounded-lg">
+                    <h3 class="text-xl font-bold mb-4 text-center">Maternity Care Impact</h3>
+                    <canvas id="maternityChart" width="400" height="300"></canvas>
+                </div>
+                
+                <!-- Regional Health Metrics -->
+                <div class="bg-gray-800 p-6 rounded-lg">
+                    <h3 class="text-xl font-bold mb-4 text-center">Regional Health Improvements</h3>
+                    <canvas id="regionalChart" width="400" height="300"></canvas>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-20 bg-white">
+        <div class="container mx-auto px-6 text-center">
+            <h2 class="text-3xl lg:text-4xl font-bold mb-8 text-gray-800">
+                About HealthBridge
+            </h2>
+            <p class="text-lg text-gray-600 max-w-3xl mx-auto leading-relaxed">
+                HealthBridge is a comprehensive healthcare platform designed specifically for Southeast Asian communities. 
+                Our mission is to bridge the gap between traditional healthcare practices and modern medical knowledge, 
+                providing accessible, culturally-sensitive health services through innovative technology.
+            </p>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="gradient-bg text-white py-12">
+        <div class="container mx-auto px-6">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div>
+                    <div class="flex items-center space-x-3 mb-4">
+                        <div class="w-8 h-8 bg-white rounded-full flex items-center justify-center">
+                            <span class="text-emerald-600 font-bold">H</span>
+                        </div>
+                        <span class="text-lg font-bold">HealthBridge</span>
+                    </div>
+                    <p class="text-emerald-100">
+                        Bridging the Gap to Better Health
+                    </p>
+                </div>
+                <div>
+                    <h4 class="font-bold mb-4">Features</h4>
+                    <ul class="space-y-2 text-emerald-100">
+                        <li>Telehealth Consultations</li>
+                        <li>Health Education</li>
+                        <li>Maternity Care</li>
+                        <li>AI Assistant</li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-bold mb-4">Contact</h4>
+                    <p class="text-emerald-100">
+                        Download our app to start your health journey today.
+                    </p>
+                </div>
+            </div>
+            <div class="border-t border-emerald-400 mt-8 pt-8 text-center text-emerald-100">
+                <p>&copy; 2024 HealthBridge. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Telehealth Growth Chart
+        const telehealthCtx = document.getElementById('telehealthChart').getContext('2d');
+        new Chart(telehealthCtx, {
+            type: 'line',
+            data: {
+                labels: ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun'],
+                datasets: [{
+                    label: 'Monthly Consultations',
+                    data: [1200, 1800, 2400, 3200, 4100, 5000],
+                    borderColor: '#10b981',
+                    backgroundColor: 'rgba(16, 185, 129, 0.1)',
+                    tension: 0.4,
+                    fill: true
+                }]
+            },
+            options: {
+                responsive: true,
+                plugins: {
+                    legend: {
+                        labels: { color: 'white' }
+                    }
+                },
+                scales: {
+                    x: { ticks: { color: 'white' } },
+                    y: { ticks: { color: 'white' } }
+                }
+            }
+        });
+
+        // Health Education Engagement Chart
+        const educationCtx = document.getElementById('educationChart').getContext('2d');
+        new Chart(educationCtx, {
+            type: 'doughnut',
+            data: {
+                labels: ['Nutrition', 'Exercise', 'Disease Prevention', 'Mental Health'],
+                datasets: [{
+                    data: [35, 25, 25, 15],
+                    backgroundColor: ['#10b981', '#06b6d4', '#8b5cf6', '#f59e0b']
+                }]
+            },
+            options: {
+                responsive: true,
+                plugins: {
+                    legend: {
+                        labels: { color: 'white' }
+                    }
+                }
+            }
+        });
+
+        // Maternity Care Chart
+        const maternityCtx = document.getElementById('maternityChart').getContext('2d');
+        new Chart(maternityCtx, {
+            type: 'bar',
+            data: {
+                labels: ['Prenatal Care', 'Safe Delivery', 'Postnatal Care', 'Newborn Care'],
+                datasets: [{
+                    label: 'Improvement %',
+                    data: [85, 92, 78, 88],
+                    backgroundColor: '#ec4899'
+                }]
+            },
+            options: {
+                responsive: true,
+                plugins: {
+                    legend: {
+                        labels: { color: 'white' }
+                    }
+                },
+                scales: {
+                    x: { ticks: { color: 'white' } },
+                    y: { 
+                        ticks: { color: 'white' },
+                        beginAtZero: true,
+                        max: 100
+                    }
+                }
+            }
+        });
+
+        // Regional Health Chart
+        const regionalCtx = document.getElementById('regionalChart').getContext('2d');
+        new Chart(regionalCtx, {
+            type: 'radar',
+            data: {
+                labels: ['Malaria Prevention', 'Maternal Health', 'Child Nutrition', 'Vaccination', 'Health Education'],
+                datasets: [{
+                    label: 'Before HealthBridge',
+                    data: [45, 60, 55, 70, 40],
+                    borderColor: '#ef4444',
+                    backgroundColor: 'rgba(239, 68, 68, 0.1)'
+                }, {
+                    label: 'After HealthBridge',
+                    data: [85, 90, 88, 95, 92],
+                    borderColor: '#10b981',
+                    backgroundColor: 'rgba(16, 185, 129, 0.1)'
+                }]
+            },
+            options: {
+                responsive: true,
+                plugins: {
+                    legend: {
+                        labels: { color: 'white' }
+                    }
+                },
+                scales: {
+                    r: {
+                        ticks: { color: 'white' },
+                        grid: { color: 'rgba(255, 255, 255, 0.2)' },
+                        angleLines: { color: 'rgba(255, 255, 255, 0.2)' },
+                        beginAtZero: true,
+                        max: 100
+                    }
+                }
+            }
+        });
+    </script>
+</body>
+</html>
